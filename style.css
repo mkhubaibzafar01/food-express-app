@@ -1,0 +1,142 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    /* Background Image with Overlay */
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1470&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.app-container {
+    background: rgba(255, 255, 255, 0.1); /* Glassmorphism Effect */
+    backdrop-filter: blur(15px);
+    width: 400px;
+    padding: 30px;
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    color: #ff4757;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 0.9rem;
+    color: #dfe4ea;
+    margin-bottom: 20px;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.2);
+    margin: 20px 0;
+}
+
+/* Loader Styling */
+#loader-container {
+    margin: 20px 0;
+}
+
+#loading-text {
+    font-style: italic;
+    color: #ffa502;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { opacity: 0.5; }
+    50% { opacity: 1; }
+    100% { opacity: 0.5; }
+}
+
+/* Menu Section */
+#menu-section h3 {
+    text-align: left;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+#food-list {
+    list-style: none;
+    text-align: left;
+}
+
+.food-card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 12px 20px;
+    margin-bottom: 10px;
+    border-radius: 12px;
+    border: 1px solid transparent;
+    transition: 0.3s all ease;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+}
+
+.food-card:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: #ff4757;
+    transform: translateX(5px);
+}
+
+.food-card.active {
+    background: #ff4757;
+    color: white;
+}
+
+/* Status Section */
+#status-update {
+    background: rgba(46, 213, 115, 0.2);
+    color: #2ed573;
+    border: 1px solid #2ed573 !important;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    margin: 15px 0;
+}
+
+/* Button Styling */
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background: #ff4757;
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(255, 71, 87, 0.3);
+}
+
+button:hover:not(:disabled) {
+    background: #ff6b81;
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    background: #57606f;
+    cursor: not-allowed;
+    box-shadow: none;
+}
